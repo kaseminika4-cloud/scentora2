@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d5b8c4">
+  <meta name="description" content="فروشگاه نمایشی سنتورا؛ جست‌وجو و فیلتر عطرها بر اساس رایحه، حجم و قیمت.">
+  <title>فروشگاه عطر | سنتورا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="interactions.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="shop.css">
+  <script src="cart-store.js" defer></script>
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <div class="page-backdrop" aria-hidden="true"></div>
+  <div class="page-shell shop-page">
+    <div class="service-note">ارسال رایگان برای سفارش‌های بالای ۳ میلیون تومان <span>✦</span> پشتیبانی رایحه، همراه انتخاب تو</div>
+    <header class="site-header glass shop-header" id="top">
+      <a class="brand" href="index.html" aria-label="سنتورا، صفحهٔ اصلی"><span class="brand-mark">✳</span><span>سنتورا<small>رایحه‌ای برای تو</small></span></a>
+      <nav class="main-nav" aria-label="ناوبری اصلی">
+        <a class="is-current" href="shop.html" aria-current="page">فروشگاه</a>
+        <a href="index.html#scents">رایحه‌ها</a>
+        <a href="about.html">داستان ما</a>
+        <a href="index.html#reviews">نظرها</a>
+        <a href="journal.html">مجله</a>
+        <a href="contact.html">تماس با ما</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button shop-search-shortcut" type="button" aria-label="رفتن به جست‌وجوی عطر" title="جست‌وجو">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <a class="icon-button" href="index.html#reviews" aria-label="حساب کاربری" title="حساب کاربری"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.3 20c.5-3.4 3.2-5.4 6.7-5.4s6.2 2 6.7 5.4"/></svg></a>
+        <a class="cart-button" href="cart.html" aria-label="رفتن به سبد خرید">سبد <span class="cart-count">۰</span></a>
+        <button class="menu-toggle" type="button" aria-label="باز کردن منو" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main class="shop-main">
+      <section class="shop-intro" aria-labelledby="shop-title">
+        <span class="shop-flower-mark" aria-hidden="true">✿</span>
+        <h1 id="shop-title">همهٔ <em>عطرها</em></h1>
+        <p>رایحهٔ امضای خودت را پیدا کن</p>
+      </section>
+
+      <div class="shop-toolbar">
+        <label class="shop-search" for="catalog-search">
+          <span class="visually-hidden">جست‌وجوی عطر</span>
+          <input id="catalog-search" type="search" placeholder="جست‌وجوی عطر" autocomplete="off">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.5 4.5"/></svg>
+        </label>
+        <label class="shop-sort" for="catalog-sort"><span>مرتب‌سازی</span>
+          <span class="shop-sort-control">
+            <select id="catalog-sort">
+              <option value="featured">پیشنهاد سنتورا</option>
+              <option value="price-asc">قیمت: از کم به زیاد</option>
+              <option value="price-desc">قیمت: از زیاد به کم</option>
+              <option value="name">نام عطر</option>
+            </select>
+          </span>
+        </label>
+      </div>
+
+      <div class="shop-layout">
+        <aside class="filter-panel glass" aria-labelledby="filters-title">
+          <div class="filter-panel-heading"><h2 id="filters-title">فیلترها</h2><span aria-hidden="true">☷</span></div>
+          <details class="filter-group" open>
+            <summary>برند</summary>
+            <label class="filter-option"><input type="checkbox" name="brand" value="سنتورا" checked><span>سنتورا</span></label>
+          </details>
+          <details class="filter-group" open>
+            <summary>خانوادهٔ رایحه</summary>
+            <label class="filter-option"><input type="checkbox" name="family" value="گلی"><span>گلی</span></label>
+            <label class="filter-option"><input type="checkbox" name="family" value="کهربایی"><span>کهربایی</span></label>
+            <label class="filter-option"><input type="checkbox" name="family" value="تازه"><span>تازه</span></label>
+            <label class="filter-option"><input type="checkbox" name="family" value="سبز"><span>سبز</span></label>
+            <label class="filter-option"><input type="checkbox" name="family" value="چوبی"><span>چوبی</span></label>
+          </details>
+          <details class="filter-group" open>
+            <summary>قیمت</summary>
+            <div class="price-range"><input id="price-min" type="number" min="0" max="5000000" step="100000" value="0" aria-label="حداقل قیمت"><span>تا</span><input id="price-max" type="number" min="0" max="5000000" step="100000" value="5000000" aria-label="حداکثر قیمت"></div>
+            <input id="price-slider" class="price-slider" type="range" min="1000000" max="5000000" step="100000" value="5000000" aria-label="حداکثر قیمت">
+          </details>
+          <details class="filter-group" open>
+            <summary>حجم</summary>
+            <label class="filter-option"><input type="checkbox" name="volume" value="50"><span>۵۰ میل</span></label>
+            <label class="filter-option"><input type="checkbox" name="volume" value="100"><span>۱۰۰ میل</span></label>
+          </details>
+          <details class="filter-group" open>
+            <summary>موجودی</summary>
+            <label class="filter-option"><input id="in-stock-only" type="checkbox"><span>فقط موجودها</span></label>
+          </details>
+          <button class="clear-filters" type="button">پاک‌کردن فیلترها</button>
+        </aside>
+
+        <section class="catalog-area" aria-label="فهرست عطرها">
+          <div class="catalog-meta"><p><strong id="result-count">۶</strong> عطر برای کشف</p><span>محصولات نمایشی سنتورا</span></div>
+          <div class="shop-product-grid" id="shop-product-grid">
+            <article class="product-card glass shop-product-card" data-product-id="rose" data-name="مهتاب صورتی" data-brand="سنتورا" data-family="گلی" data-price="2850000" data-volume="50" data-stock="true" data-order="1">
+              <button class="favorite" type="button" aria-label="افزودن مهتاب صورتی به علاقه‌مندی‌ها">♡</button>
+              <div class="product-photo photo-rose shop-product-photo" role="img" aria-label="شیشه عطر مهتاب صورتی در میان گل‌های لطیف"><span class="product-badge">پرفروش</span></div>
+              <div class="product-info"><p class="product-brand">سنتورا · مجموعهٔ گل‌ها</p><h2>مهتابِ صورتی</h2><div class="product-meta"><span>ادوپرفیوم · ۵۰ میل</span><strong>۲٬۸۵۰٬۰۰۰ <small>تومان</small></strong></div><p class="stock-status">● موجود</p><button class="button add-to-cart" type="button">افزودن به سبد <span>＋</span></button></div>
+            </article>
+            <article class="product-card glass shop-product-card" data-product-id="amber" data-name="سپیده طلایی" data-brand="سنتورا" data-family="کهربایی" data-price="3120000" data-volume="50" data-stock="true" data-order="2">
+              <button class="favorite" type="button" aria-label="افزودن سپیده طلایی به علاقه‌مندی‌ها">♡</button>
+              <div class="product-photo photo-amber shop-product-photo" role="img" aria-label="شیشه عطر سپیده طلایی در فضایی گرم و روشن"><span class="product-badge">انتخاب ویژه</span></div>
+              <div class="product-info"><p class="product-brand">سنتورا · مجموعهٔ نور</p><h2>سپیدهٔ طلایی</h2><div class="product-meta"><span>ادوپرفیوم · ۵۰ میل</span><strong>۳٬۱۲۰٬۰۰۰ <small>تومان</small></strong></div><p class="stock-status">● موجود</p><button class="button add-to-cart" type="button">افزودن به سبد <span>＋</span></button></div>
+            </article>
+            <article class="product-card glass shop-product-card" data-product-id="lilac" data-name="باران بنفش" data-brand="سنتورا" data-family="تازه" data-price="2690000" data-volume="50" data-stock="true" data-order="3">
+              <button class="favorite" type="button" aria-label="افزودن باران بنفش به علاقه‌مندی‌ها">♡</button>
+              <div class="product-photo photo-lilac shop-product-photo" role="img" aria-label="شیشه عطر باران بنفش در باغی پس از باران"><span class="product-badge">رایحهٔ تازه</span></div>
+              <div class="product-info"><p class="product-brand">سنتورا · مجموعهٔ آرامش</p><h2>بارانِ بنفش</h2><div class="product-meta"><span>ادوپرفیوم · ۵۰ میل</span><strong>۲٬۶۹۰٬۰۰۰ <small>تومان</small></strong></div><p class="stock-status">● موجود</p><button class="button add-to-cart" type="button">افزودن به سبد <span>＋</span></button></div>
+            </article>
+            <article class="product-card glass shop-product-card" data-product-id="green" data-name="باغ باران" data-brand="سنتورا" data-family="سبز" data-price="2450000" data-volume="100" data-stock="true" data-order="4">
+              <button class="favorite" type="button" aria-label="افزودن باغ باران به علاقه‌مندی‌ها">♡</button>
+              <div class="product-photo photo-green shop-product-photo" role="img" aria-label="شیشه عطر سبز در باغی روشن پس از باران"><span class="product-badge">حس تازگی</span></div>
+              <div class="product-info"><p class="product-brand">سنتورا · مجموعهٔ باغ</p><h2>باغِ باران</h2><div class="product-meta"><span>ادوپرفیوم · ۱۰۰ میل</span><strong>۲٬۴۵۰٬۰۰۰ <small>تومان</small></strong></div><p class="stock-status">● موجود</p><button class="button add-to-cart" type="button">افزودن به سبد <span>＋</span></button></div>
+            </article>
+            <article class="product-card glass shop-product-card" data-product-id="clear" data-name="آینه بلور" data-brand="سنتورا" data-family="گلی" data-price="3450000" data-volume="100" data-stock="true" data-order="5">
+              <button class="favorite" type="button" aria-label="افزودن آینه بلور به علاقه‌مندی‌ها">♡</button>
+              <div class="product-photo photo-clear shop-product-photo" role="img" aria-label="شیشه شفاف عطر در کنار گل‌های سفید و صورتی"><span class="product-badge">شفاف و لطیف</span></div>
+              <div class="product-info"><p class="product-brand">سنتورا · مجموعهٔ بلور</p><h2>آینهٔ بلور</h2><div class="product-meta"><span>ادوپرفیوم · ۱۰۰ میل</span><strong>۳٬۴۵۰٬۰۰۰ <small>تومان</small></strong></div><p class="stock-status">● موجود</p><button class="button add-to-cart" type="button">افزودن به سبد <span>＋</span></button></div>
+            </article>
+            <article class="product-card glass shop-product-card" data-product-id="plum" data-name="شب ارغوانی" data-brand="سنتورا" data-family="چوبی" data-price="3650000" data-volume="50" data-stock="true" data-order="6">
+              <button class="favorite" type="button" aria-label="افزودن شب ارغوانی به علاقه‌مندی‌ها">♡</button>
+              <div class="product-photo photo-plum shop-product-photo" role="img" aria-label="شیشه عطر ارغوانی در فضای گلستان شامگاهی"><span class="product-badge">انتخاب شب</span></div>
+              <div class="product-info"><p class="product-brand">سنتورا · مجموعهٔ شب</p><h2>شبِ ارغوانی</h2><div class="product-meta"><span>ادوپرفیوم · ۵۰ میل</span><strong>۳٬۶۵۰٬۰۰۰ <small>تومان</small></strong></div><p class="stock-status">● موجود</p><button class="button add-to-cart" type="button">افزودن به سبد <span>＋</span></button></div>
+            </article>
+          </div>
+          <div class="catalog-empty glass" id="catalog-empty" hidden><span>✧</span><h2>عطری پیدا نشد</h2><p>فیلترها یا واژهٔ جست‌وجو را تغییر بده.</p><button class="button clear-empty" type="button">پاک‌کردن فیلترها</button></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer" aria-label="پاورقی سنتورا"><div class="site-footer-panel"><nav class="site-footer-grid" aria-label="پیوندهای پایین صفحه"><section class="footer-column"><h2>BRAND</h2><a href="about.html">درباره برند</a><a href="contact.html">شبکه‌های اجتماعی</a></section><section class="footer-column"><h2>فروشگاه</h2><a href="shop.html">محصولات جدید</a><a href="shop.html">پرفروش‌ها</a><a href="shop.html">تخفیف‌ها</a></section><section class="footer-column"><h2>راهنمای خرید</h2><a href="auth.html">پیگیری سفارش</a><a href="checkout.html">ارسال و پرداخت</a><a href="contact.html">مرجوعی</a></section><section class="footer-column"><h2>پشتیبانی</h2><a href="contact.html">تماس با ما</a><a href="contact.html#faq-title">سؤالات متداول</a><a href="contact.html#faq-title">قوانین</a></section></nav><div class="site-footer-bottom"><span>© 2026 All Rights Reserved</span><a href="#top">بازگشت به بالا ↑</a></div></div></footer>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

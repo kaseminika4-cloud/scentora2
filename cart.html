@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d5b8c4">
+  <meta name="description" content="سبد خرید نمایشی سنتورا؛ مرور عطرهای انتخاب‌شده پیش از ورود و ادامهٔ خرید.">
+  <title>سبد خرید | سنتورا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="interactions.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="cart.css">
+  <script src="cart-store.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+<body>
+  <div class="page-backdrop" aria-hidden="true"></div>
+  <div class="page-shell cart-page">
+    <div class="service-note">ارسال رایگان برای سفارش‌های بالای ۳ میلیون تومان <span>✦</span> پشتیبانی رایحه، همراه انتخاب تو</div>
+    <header class="site-header glass cart-header" id="top">
+      <a class="brand" href="index.html" aria-label="سنتورا، صفحهٔ اصلی"><span class="brand-mark">✳</span><span>سنتورا<small>رایحه‌ای برای تو</small></span></a>
+      <nav class="main-nav" aria-label="ناوبری اصلی">
+        <a href="index.html#products">عطرها</a>
+        <a href="about.html">داستان ما</a>
+        <a href="index.html#reviews">نظرها</a>
+        <a href="journal.html">مجله</a>
+        <a href="contact.html">تماس با ما</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-button" href="auth.html" aria-label="حساب کاربری"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.3 20c.5-3.4 3.2-5.4 6.7-5.4s6.2 2 6.7 5.4"/></svg></a>
+        <a class="cart-button" href="cart.html" aria-current="page" aria-label="سبد خرید">سبد <span class="cart-count">۰</span></a>
+        <button class="menu-toggle" type="button" aria-label="باز کردن منو" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main class="cart-main">
+      <section class="cart-heading" aria-labelledby="cart-title">
+        <p class="eyebrow">یک قدم تا انتخاب رایحه‌ات</p>
+        <h1 id="cart-title">سبد خرید <em>تو</em></h1>
+        <span class="cart-heading-ornament" aria-hidden="true">✿</span>
+      </section>
+
+      <div class="cart-layout">
+        <section class="cart-items-panel glass" aria-label="محصولات انتخاب‌شده">
+          <div class="cart-items" id="cart-items" aria-live="polite"></div>
+          <div class="cart-empty" id="cart-empty" hidden>
+            <span aria-hidden="true">✧</span>
+            <h2>سبدت هنوز خالی است</h2>
+            <p>از میان رایحه‌های سنتورا چیزی برای خودت انتخاب کن.</p>
+            <a class="button button-light" href="shop.html">رفتن به فروشگاه <span>←</span></a>
+          </div>
+          <template id="cart-row-template">
+            <article class="cart-row">
+              <img class="cart-thumb" alt="">
+              <div class="cart-product-copy"><p class="cart-brand"></p><h2 class="cart-product-name"></h2><span class="cart-volume"></span></div>
+              <div class="cart-quantity" role="group" aria-label="تغییر تعداد">
+                <button class="quantity-decrease" type="button" aria-label="کم‌کردن تعداد">−</button>
+                <output class="quantity-value"></output>
+                <button class="quantity-increase" type="button" aria-label="زیادکردن تعداد">＋</button>
+              </div>
+              <strong class="cart-line-price"></strong>
+              <button class="cart-remove" type="button" aria-label="حذف محصول">×</button>
+            </article>
+          </template>
+        </section>
+
+        <aside class="cart-summary glass" aria-labelledby="summary-title">
+          <h2 id="summary-title">خلاصهٔ سفارش</h2>
+          <div class="summary-line"><span>جمع جزئی کالاها</span><strong id="cart-subtotal"></strong></div>
+          <div class="summary-line"><span>هزینهٔ ارسال</span><strong id="cart-shipping"></strong></div>
+          <form class="coupon-form" id="coupon-form">
+            <label for="coupon-code">کد تخفیف</label>
+            <div class="coupon-controls"><input id="coupon-code" type="text" autocomplete="off" placeholder="کد تخفیف را وارد کنید"><button type="submit">اعمال</button></div>
+            <p class="coupon-feedback" id="coupon-feedback" aria-live="polite">کد نمایشی SCENTORA10 را امتحان کن.</p>
+          </form>
+          <div class="summary-line summary-discount" id="discount-line" hidden><span>تخفیف نمایشی</span><strong id="cart-discount"></strong></div>
+          <div class="summary-line summary-total"><span>مبلغ کل</span><strong id="cart-total"></strong></div>
+          <button class="button checkout-button" id="checkout-button" type="button">ورود و ادامه به تسویه‌حساب <span>←</span></button>
+          <p class="login-required">برای ثبت سفارش، ورود یا ساخت حساب لازم است.</p>
+          <p class="demo-note">قیمت‌ها، ارسال و کد تخفیف در این نسخه نمایشی هستند.</p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer" aria-label="پاورقی سنتورا"><div class="site-footer-panel"><nav class="site-footer-grid" aria-label="پیوندهای پایین صفحه"><section class="footer-column"><h2>BRAND</h2><a href="about.html">درباره برند</a><a href="contact.html">شبکه‌های اجتماعی</a></section><section class="footer-column"><h2>فروشگاه</h2><a href="shop.html">محصولات جدید</a><a href="shop.html">پرفروش‌ها</a><a href="shop.html">تخفیف‌ها</a></section><section class="footer-column"><h2>راهنمای خرید</h2><a href="auth.html">پیگیری سفارش</a><a href="checkout.html">ارسال و پرداخت</a><a href="contact.html">مرجوعی</a></section><section class="footer-column"><h2>پشتیبانی</h2><a href="contact.html">تماس با ما</a><a href="contact.html#faq-title">سؤالات متداول</a><a href="contact.html#faq-title">قوانین</a></section></nav><div class="site-footer-bottom"><span>© 2026 All Rights Reserved</span><a href="#top">بازگشت به بالا ↑</a></div></div></footer>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

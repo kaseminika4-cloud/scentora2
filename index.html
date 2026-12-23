@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d5b8c4">
+  <meta name="description" content="سنتورا؛ فروشگاه نمایشی عطر برای کشف رایحه‌های ماندگار.">
+  <title>سنتورا | عطرهای امضادار</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="interactions.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="hero-reference.css">
+  <script src="cart-store.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-backdrop" aria-hidden="true"></div>
+  <div class="page-shell">
+    <div class="service-note reveal">ارسال رایگان برای سفارش‌های بالای ۳ میلیون تومان <span>✦</span> پشتیبانی رایحه، همراه انتخاب تو</div>
+    <header class="site-header glass reveal" id="top">
+      <a class="brand" href="#top" aria-label="سنتورا، صفحه اصلی"><span class="brand-mark">✳</span><span>سنتورا<small>رایحه‌ای برای تو</small></span></a>
+      <nav class="main-nav" aria-label="ناوبری اصلی">
+        <a href="shop.html">فروشگاه</a>
+        <a href="#scents">رایحه‌ها</a>
+        <a href="about.html">داستان ما</a>
+        <a href="#reviews">نظرها</a>
+        <a href="journal.html">مجله</a>
+        <a href="contact.html">تماس با ما</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" type="button" aria-label="نمایش جست‌وجو" title="جست‌وجو">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <a class="icon-button" href="#reviews" aria-label="حساب کاربری" title="حساب کاربری"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.3 20c.5-3.4 3.2-5.4 6.7-5.4s6.2 2 6.7 5.4"/></svg></a>
+        <a class="cart-button" href="cart.html" aria-label="رفتن به سبد خرید">سبد <span class="cart-count">۰</span></a>
+        <button class="menu-toggle" type="button" aria-label="باز کردن منو" aria-expanded="false"><span></span><span></span></button>
+      </div>
+      <form class="search-box" role="search" hidden>
+        <label class="visually-hidden" for="site-search">جست‌وجوی عطر</label>
+        <input id="site-search" type="search" placeholder="نام عطر یا برند را بنویس…">
+        <button class="button button-small" type="submit">جست‌وجو</button>
+      </form>
+    </header>
+
+    <main>
+      <section class="hero-section hero-v2 hero-reference" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> سنتورا · عطرهای امضادار</p>
+          <h1 id="hero-title">عاشقِ رایحهٔ<br><em>امضادارِ خودت شو</em></h1>
+          <p class="hero-description">عطری پیدا کن که حال‌وهوایت را بازتاب دهد؛ لطیف، ماندگار و ساخته‌شده برای لحظه‌های تو.</p>
+          <div class="hero-actions">
+            <a class="text-link" href="#scents">راهنمای خانواده‌های رایحه</a>
+          </div>
+          <div class="hero-bottom-row">
+            <div class="hero-stats"><div><strong>۴</strong><span>خانوادهٔ رایحه</span></div><i></i><div><strong>۳</strong><span>عطر منتخب</span></div></div>
+            <a class="button hero-shop-button" href="#products" aria-label="کشف مجموعه"><span class="hero-cta-label">کشف مجموعه</span><span aria-hidden="true">←</span></a>
+          </div>
+        </div>
+        <div class="hero-art reveal" aria-label="تصویر عطرهای سنتورا">
+          <div class="hero-glass"><img src="assets/scentora-hero-model.png" alt="مدلی در فضایی گل‌آرایی‌شده، شیشه عطر سنتورا را در دست دارد" fetchpriority="high"></div>
+          <div class="hero-seal"><span>SCENT</span><b>۰۱</b><span>STUDIO</span></div>
+          <span class="hero-sparkle sparkle-one">✧</span><span class="hero-sparkle sparkle-two">✳</span>
+        </div>
+        <div class="hero-scroll">برای کشف رایحه‌ها <span>↓</span></div>
+      </section>
+
+      <section class="scent-section paper-panel reveal" id="scents" aria-labelledby="scent-title">
+        <div class="section-heading centered">
+          <p class="eyebrow">از کجا شروع کنیم؟</p>
+          <h2 id="scent-title">جهانِ <em>رایحه‌ها</em></h2>
+          <p>حال‌وهوای خودت را پیدا کن و از همان‌جا کشف را آغاز کن.</p>
+        </div>
+        <div class="scent-grid">
+          <a class="scent-type" href="#products"><span class="scent-icon"><svg viewBox="0 0 56 56"><path d="M28 43V18M28 26c-9-1-14-7-14-14 9 0 14 5 14 14Zm0 5c9-1 14-7 14-14-9 0-14 5-14 14ZM19 43h18M23 48h10"/></svg></span><strong>گُلی</strong><small>لطیف و رمانتیک</small></a>
+          <a class="scent-type" href="#products"><span class="scent-icon"><svg viewBox="0 0 56 56"><path d="m9 40 14-19 8 10 7-9 10 18H9Zm8 0 6-8 6 8m4 0 5-7 5 7M11 45h34"/></svg></span><strong>چوبی</strong><small>گرم و عمیق</small></a>
+          <a class="scent-type" href="#products"><span class="scent-icon"><svg viewBox="0 0 56 56"><path d="M8 22c5-7 10 7 15 0s10 7 15 0 8-1 10 1M8 31c5-7 10 7 15 0s10 7 15 0 8-1 10 1M8 40c5-7 10 7 15 0s10 7 15 0 8-1 10 1"/></svg></span><strong>تازه</strong><small>روشن و پرطراوت</small></a>
+          <a class="scent-type" href="#products"><span class="scent-icon"><svg viewBox="0 0 56 56"><path d="M28 8v40M8 28h40M14 14l28 28m0-28L14 42M28 8l4 9-4 5-4-5 4-9Zm20 20-9 4-5-4 5-4 9 4ZM28 48l-4-9 4-5 4 5-4 9ZM8 28l9-4 5 4-5 4-9-4Z"/></svg></span><strong>کهربایی</strong><small>دلنشین و ماندگار</small></a>
+        </div>
+      </section>
+
+      <section class="products-section section-space" id="products" aria-labelledby="products-title">
+        <div class="section-heading split-heading reveal"><div><p class="eyebrow">دست‌چین سنتورا</p><h2 id="products-title">رایحه‌های <em>محبوب</em></h2></div><a class="text-link" href="shop.html">دیدن همهٔ عطرها <span>←</span></a></div>
+        <div class="product-grid">
+          <article class="product-card glass reveal" data-product-id="rose"><button class="favorite" type="button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><a class="product-photo photo-rose" href="#products" aria-label="مشاهده عطر مهتاب"><span class="product-badge">پرفروش</span></a><div class="product-info"><p class="product-brand">سنتورا · مجموعهٔ گل‌ها</p><h3>مهتابِ صورتی</h3><div class="product-meta"><span>ادوپرفیوم · ۵۰ میل</span><strong>۲٬۸۵۰٬۰۰۰ <small>تومان</small></strong></div><button class="button add-to-cart" type="button">افزودن به سبد <span>＋</span></button></div></article>
+          <article class="product-card glass reveal" data-product-id="amber"><button class="favorite" type="button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><a class="product-photo photo-amber" href="#products" aria-label="مشاهده عطر سپیده"><span class="product-badge">انتخاب ویژه</span></a><div class="product-info"><p class="product-brand">سنتورا · مجموعهٔ نور</p><h3>سپیدهٔ طلایی</h3><div class="product-meta"><span>ادوپرفیوم · ۵۰ میل</span><strong>۳٬۱۲۰٬۰۰۰ <small>تومان</small></strong></div><button class="button add-to-cart" type="button">افزودن به سبد <span>＋</span></button></div></article>
+          <article class="product-card glass reveal" data-product-id="lilac"><button class="favorite" type="button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button><a class="product-photo photo-lilac" href="#products" aria-label="مشاهده عطر باران بنفش"><span class="product-badge">رایحهٔ تازه</span></a><div class="product-info"><p class="product-brand">سنتورا · مجموعهٔ آرامش</p><h3>بارانِ بنفش</h3><div class="product-meta"><span>ادوپرفیوم · ۵۰ میل</span><strong>۲٬۶۹۰٬۰۰۰ <small>تومان</small></strong></div><button class="button add-to-cart" type="button">افزودن به سبد <span>＋</span></button></div></article>
+        </div>
+      </section>
+
+      <section class="story-section reveal" id="story" aria-labelledby="story-title">
+        <div class="story-image"><img src="assets/scentora-hero-vibrant.png" alt="جزئیات شیشه‌های عطر سنتورا در کنار گل‌های سفید" loading="lazy"></div>
+        <div class="story-copy"><p class="eyebrow">آیینِ هر روز</p><h2 id="story-title">لطافت را<br><em>به خاطر بسپار.</em></h2><p>هر عطر، ترکیبی از لحظه‌هاست؛ از نخستین نت تا ردّی که در خاطر می‌ماند. ما برای هر روز، رایحه‌ای با حس و داستانی تازه انتخاب کرده‌ایم.</p><div class="values-grid"><div><span>✿</span><strong>ترکیب‌های سنجیده</strong><small>هماهنگی نت‌ها با ظرافت انتخاب می‌شود.</small></div><div><span>✧</span><strong>رایحهٔ ماندگار</strong><small>برای لحظه‌هایی که دوست داری ادامه یابند.</small></div><div><span>♧</span><strong>انتخاب آگاهانه</strong><small>اطلاعات روشن برای انتخابی دلنشین.</small></div></div><a class="button button-light" href="#scents">راهنمای رایحه <span>←</span></a></div>
+      </section>
+
+      <section class="reviews-section section-space" id="reviews" aria-labelledby="reviews-title">
+        <div class="section-heading centered reveal"><p class="eyebrow">از نگاه همراهان ما</p><h2 id="reviews-title">دوست‌داشتنی از نگاهِ <em>شما</em></h2><p>نظرهای نمایشی برای پیش‌نمایش تجربهٔ فروشگاه</p></div>
+        <div class="review-grid">
+          <article class="review-card glass reveal"><div class="review-top"><span class="quote-mark">“</span><span class="stars" aria-label="۵ از ۵ ستاره">★★★★★</span></div><p>«رایحه خیلی لطیف و خوش‌ساخت است. بسته‌بندی آرام و زیبا هم تجربه را کامل کرد.»</p><div class="review-person"><span class="avatar">ن</span><span><strong>نگار م.</strong><small>خریدار نمایشی</small></span><span class="verified">✓</span></div></article>
+          <article class="review-card glass reveal"><div class="review-top"><span class="quote-mark">“</span><span class="stars" aria-label="۵ از ۵ ستاره">★★★★★</span></div><p>«توضیحات نت‌ها کمک کرد راحت‌تر انتخاب کنم. بوی عطر دقیقاً همان حس گرم و آرامی را دارد که می‌خواستم.»</p><div class="review-person"><span class="avatar avatar-two">آ</span><span><strong>آرزو ک.</strong><small>خریدار نمایشی</small></span><span class="verified">✓</span></div></article>
+          <article class="review-card glass reveal"><div class="review-top"><span class="quote-mark">“</span><span class="stars" aria-label="۵ از ۵ ستاره">★★★★★</span></div><p>«یک انتخاب دوست‌داشتنی برای استفادهٔ روزانه؛ رایحه‌اش سبک است و حس تازگی دارد.»</p><div class="review-person"><span class="avatar avatar-three">م</span><span><strong>مینا ر.</strong><small>خریدار نمایشی</small></span><span class="verified">✓</span></div></article>
+        </div>
+        <p class="demo-disclaimer">نظرهای این صفحه نمونه هستند و به مشتری واقعی تعلق ندارند.</p>
+      </section>
+
+      <section class="journal-section section-space" id="journal" aria-labelledby="journal-title">
+        <div class="section-heading split-heading reveal"><div><p class="eyebrow">دفترچهٔ رایحه</p><h2 id="journal-title">کمی بیشتر <em>بخوانیم</em></h2></div><a class="text-link" href="journal.html">همهٔ نوشته‌ها <span>←</span></a></div>
+        <div class="journal-grid">
+          <article class="journal-card glass reveal"><a class="journal-photo journal-photo-one" href="journal.html" aria-label="مطالعه راهنمای نت‌های عطر"></a><div class="journal-copy"><div class="journal-meta"><span>راهنمای رایحه</span><span>۵ دقیقه مطالعه</span></div><h3>نت‌های آغازین؛ اولین برخورد با عطر</h3><p>چطور از چند لحظهٔ نخست، حال‌وهوای یک رایحه را بشناسیم؟</p><a class="journal-link" href="journal.html">خواندن مقاله <span>←</span></a></div></article>
+          <article class="journal-card glass reveal"><a class="journal-photo journal-photo-two" href="journal.html" aria-label="مطالعه راهنمای انتخاب رایحه"></a><div class="journal-copy"><div class="journal-meta"><span>راهنمای انتخاب</span><span>۴ دقیقه مطالعه</span></div><h3>چطور رایحهٔ امضای خودت را پیدا کنی؟</h3><p>از خانواده‌های بویایی شروع کن و انتخابت را به حس خودت بسپار.</p><a class="journal-link" href="journal.html">خواندن مقاله <span>←</span></a></div></article>
+          <article class="journal-card glass reveal"><a class="journal-photo journal-photo-three" href="journal.html" aria-label="مطالعه راهنمای نگهداری عطر"></a><div class="journal-copy"><div class="journal-meta"><span>مراقبت از عطر</span><span>۳ دقیقه مطالعه</span></div><h3>چند نکته برای نگهداری بهتر از عطر</h3><p>با چند عادت ساده، رایحه را برای لحظه‌های بیشتری حفظ کن.</p><a class="journal-link" href="journal.html">خواندن مقاله <span>←</span></a></div></article>
+        </div>
+      </section>
+
+      <section class="newsletter-section reveal" id="newsletter" aria-labelledby="newsletter-title">
+        <div class="newsletter-copy"><p class="eyebrow">نامه‌های خوش‌بو</p><h2 id="newsletter-title">تازه‌های سنتورا، <em>آرام و دلنشین.</em></h2><p>برای دریافت راهنمای رایحه و خبر مجموعه‌های تازه، ایمیلت را ثبت کن.</p></div>
+        <form class="newsletter-form" novalidate>
+          <label class="visually-hidden" for="newsletter-email">نشانی ایمیل</label>
+          <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="نشانی ایمیل تو" required>
+          <button class="button" type="submit">عضویت در خبرنامه <span>←</span></button>
+          <p class="newsletter-feedback" role="status" aria-live="polite">عضویت در این نسخه فقط نمایشی است.</p>
+        </form>
+        <span class="newsletter-sparkle" aria-hidden="true">✧</span>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-label="پاورقی سنتورا"><div class="site-footer-panel"><nav class="site-footer-grid" aria-label="پیوندهای پایین صفحه"><section class="footer-column"><h2>BRAND</h2><a href="about.html">درباره برند</a><a href="contact.html">شبکه‌های اجتماعی</a></section><section class="footer-column"><h2>فروشگاه</h2><a href="shop.html">محصولات جدید</a><a href="shop.html">پرفروش‌ها</a><a href="shop.html">تخفیف‌ها</a></section><section class="footer-column"><h2>راهنمای خرید</h2><a href="auth.html">پیگیری سفارش</a><a href="checkout.html">ارسال و پرداخت</a><a href="contact.html">مرجوعی</a></section><section class="footer-column"><h2>پشتیبانی</h2><a href="contact.html">تماس با ما</a><a href="contact.html#faq-title">سؤالات متداول</a><a href="contact.html#faq-title">قوانین</a></section></nav><div class="site-footer-bottom"><span>© 2026 All Rights Reserved</span><a href="#top">بازگشت به بالا ↑</a></div></div></footer>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+
+
